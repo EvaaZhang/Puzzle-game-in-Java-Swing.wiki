@@ -4,6 +4,7 @@ Welcome to the Puzzle-Game-in-Java-Swing-Wiki! This Wiki serves as the primary d
 
 
 Table of Contents
+
 [Overview](https://github.com/EvaaZhang/Puzzle-game-in-Java-Swing/wiki/Home/_edit#overview)
 
 [Features](https://github.com/EvaaZhang/Puzzle-game-in-Java-Swing/wiki/Home/_edit#features)
